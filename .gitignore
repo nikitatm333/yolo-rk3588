@@ -1,0 +1,40 @@
+# --- Артефакты моделей ---
+*.onnx
+*.pt
+*.pth
+*.rknn
+*.tflite
+*.bin
+*.npy
+*.npz
+
+models/*
+!models/.gitkeep
+
+# --- Скачанные сторонние пакеты/исходники ---
+vendor/*
+!vendor/.gitkeep
+
+# --- Калибровочные картинки и подписи классов ---
+datasets/images/*
+!datasets/images/.gitkeep
+datasets/coco_80_labels_list.txt
+
+# --- Временные файлы конвертации и сборки ---
+out/*
+!out/.gitkeep
+build/
+board/build/
+*.o
+*.so.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Логи и временное ---
+*.log
+*.part
+.DS_Store

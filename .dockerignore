@@ -1,0 +1,7 @@
+models/
+datasets/images/
+out/
+board/
+tools/
+logs/
+.git/
