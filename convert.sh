@@ -73,4 +73,6 @@ docker run --rm -v "$ROOT":/work -w /work "$IMAGE" \
 	python3 rknn_convert.py --onnx "$ONNX_REL" --output "$OUT_REL" \
 	--platform "$PLATFORM" --dtype "$DTYPE" --mean "$MEAN" --std "$STD" $CALIB_ARG
 
+docker run --rm -v "$ROOT":/work -w /work "$IMAGE" chown "$(id -u):$(id -g)" "$OUT_REL"
+
 ls -lh "$OUT"
