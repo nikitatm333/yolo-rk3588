@@ -18,6 +18,10 @@ vendor/*
 # --- Калибровочные картинки и подписи классов ---
 datasets/images/*
 !datasets/images/.gitkeep
+datasets/calib_cam/
+datasets/coco/
+datasets/val_cam/
+datasets/calib_*.txt
 datasets/coco_80_labels_list.txt
 
 # --- Временные файлы конвертации и сборки ---
